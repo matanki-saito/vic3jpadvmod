@@ -225,7 +225,7 @@
  rcw_map_green: "[SCOPE.sCountry('rcw_map_owner').GetName]は#b 緑軍#!に同調している"
  rcw_map_black: "[SCOPE.sCountry('rcw_map_owner').GetName]は#b 無政府主義運動#!に同調している"
  rcw_map_democratic: "[SCOPE.sCountry('rcw_map_owner').GetName]は#b 白色民主派#!に同調している"
- rcw_map_separatist: "[SCOPE.sCountry('rcw_map_owner').GetName]は独立を目指す#b 分離主義#!国家である#!"
+ rcw_map_separatist: "[SCOPE.sCountry('rcw_map_owner').GetName]は独立を目指す#b 分離主義#!国家である"
  rcw.4.t1: "[SCOPE.sState('rcw_terror_state').GetName]の赤色テロ"
  rcw.4.t2: "[SCOPE.sState('rcw_terror_state').GetName]の白色テロ"
  rcw.4.t3: "[SCOPE.sState('rcw_terror_state').GetName]の大規模テロ"

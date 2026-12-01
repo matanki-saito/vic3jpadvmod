@@ -455,3 +455,4 @@
  election_generic.2.c: "[SCOPE.gsInterestGroup('party_3_ig_scope').GetLeader.GetFullName]はこの仕事にふさわしい人物です。"
  election_generic.2.e: "[SCOPE.gsInterestGroup('party_4_ig_scope').GetLeader.GetFullName]の話には耳を傾ける価値があります。"
  modifier_election_popularity_boost: "有権者の支持"
+ argentinian_frontier_modifier: "アルゼンチンの辺境"

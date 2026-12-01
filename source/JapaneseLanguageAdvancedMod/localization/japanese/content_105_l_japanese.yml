@@ -184,7 +184,6 @@
  je_springtime_of_the_peoples_tt_3: "#ITALIC 革命の勝利#!で完了した場合 : \nイベント#variable $peoples_springtime.7.t$#!が開始"
  je_springtime_of_the_peoples_tt_4: "#ITALIC 反動主義の勝利#!で完了した場合 : \nイベント#variable $peoples_springtime.8.t$#!が開始"
  springtime_of_the_peoples_timer_tt: "連続#b 12#!カ月にわたり以下に該当しています (現在 : #v [ROOT.GetCountry.MakeScope.Var('springtime_timer_var').GetValue]#!) : "
- springtime_of_the_peoples_timer_dummy_tt: "連続#b 12#!カ月にわたり以下に該当しています : "
  je_suffragists: "女性参政権の呼びかけ"
  je_suffragists_reason: "女性への選挙権付与を求める参政権運動の高まりは、現代の政治状況において顕著な特徴となっています。"
  suffragist_events.9.t: "女性への投票"
