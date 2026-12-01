@@ -146,7 +146,7 @@
  india_events.5.a: "軍隊を送り込んで、暴動を鎮圧する。"
  india_events.5.b: "暴動が深刻化する前に、農民の負債を帳消しにする。"
  slaves_freed_in_state_tt: "[SCOPE.sState('riots_site_scope').GetName]の[GetPopType('slaves').GetName]がすべて解放されます"
- india_events.6.t: "ヒンドゥー教国家[SCOPE.sCountry('polish_rebel_country_scope').GetAdjectiveNoFormatting]の陰謀"
+ india_events.6.t: "ヒンドゥー教国家[SCOPE.sCountry('enemy_great_power_scope').GetAdjectiveNoFormatting]の陰謀"
  india_events.6.d: "インドの革命家らが[SCOPE.sCountry('enemy_great_power_scope').GetAdjective]政府の工作員と手を組んで陰謀を企んでいることを、我が国の諜報機関が突き止めた。彼らは[SCOPE.sCountry('overlord_scope').GetAdjective]の支配に異論を唱え、インド全土で反乱を起こそうとしている。"
  india_events.6.f: "「どうやら彼らは、自分たちをガダル党と呼んでいるようです」\n\n「それは面白いな」\n\n「なぜですか、閣下？」\n\n「ガダルとは反逆を意味するのだ。そして、ガダーリは裏切りを意味する。奇遇だな。同じものでも、視点を変えれば違うものに見えるのだ」"
  india_events.6.a: "今すぐ介入しなければならない。"
@@ -510,7 +510,7 @@
  federation_of_india.3.f: "「全インドを代表すると宣言する政府の考えは、[SCOPE.sCountry('relevant_country').GetNameNoFormatting]国のそれとは根本的に相容れないものだ。彼らは他のインド諸国と公平な協定を結ぼうとする気がないのだと、自らの行いで証明した。[ROOT.GetCountry.GetRuler.GetLastNameNoFormatting]政府の外交的姿勢が根本的に変わらない限り、[ROOT.GetCountry.GetCustom('get_federation_union')]のためであろうが、そうでなかろうが、建設的で永続的な和解に達することはないのではないかと、私は懸念している。\n\n従って、主権を有する[SCOPE.sCountry('relevant_country').GetNameNoFormatting]の[SCOPE.sCountry('relevant_country').GetRuler.GetPrimaryRoleTitle]であるこの私は、他のインド諸国の同胞にならい、件の[ROOT.GetCountry.GetCustom('get_federation_union')]への加入検討を無期限に停止すると発表する」"
  federation_of_india.3.a: "インドは一つになる。ペンを使ってであろうが、剣を使ってであろうが。"
  federation_of_india.3.b: "絹の手袋をしていては、革命など成し得ないのだ。"
- federation_of_india.4.t: "[SCOPE.sCountry('india_scope').GetNameNoFlag]が加入を要請"
+ federation_of_india.4.t: "[SCOPE.sCountry('relevant_princely_state').GetName]が加入を要請"
  federation_of_india.4.d: "[SCOPE.sCountry('relevant_princely_state').GetNameNoFlag]の[SCOPE.sCountry('relevant_princely_state').GetRuler.GetPrimaryRoleTitle]が、[SCOPE.sCountry('relevant_princely_state').GetRuler.GetHerHis]の$BHT$[ROOT.GetCountry.GetCustom('get_federation_union')]への加入を要請しました。"
  federation_of_india.4.f: "「[SCOPE.sCountry('relevant_princely_state').GetNameNoFormatting]の支配者であるこの私、[SCOPE.sCountry('relevant_princely_state').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('relevant_princely_state').GetRuler.GetLastNameNoFormatting]は、我が国における、および我が国に対する我が主権を行使する上で、本文書が我が加入書であるとし、ここに署名する。また、\n\n1. 私はここに、[ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle]、連邦立法府、連邦裁判所、および[ROOT.GetCountry.GetCustom('get_federation_union')]の目的のために設立されたその他の機関が、この我が加入書に基づき、その条項に常に従って、[ROOT.GetCountry.GetCustom('get_federation_union')]の目的のためにのみ、[SCOPE.sCountry('relevant_princely_state').GetNameNoFormatting]国との関係において行使することを意図し、$BHT$[ROOT.GetCountry.GetCustom('get_federation_union')]に加入することを宣言する」。" #- Lightly modified version of the official Instrument of Accession.
  federation_of_india.4.a: "賢い選択だ。"

@@ -796,6 +796,7 @@
  law_canton_system: "Canton System"
  law_canton_system_desc: "A variant of $law_isolationism$ where trade is only permitted in a single coastal state."
  canton_system_trade_center_trigger_tt: "Under the [GetLawType('law_canton_system').GetName] [concept_law], Trade Centers can only be constructed up to level [Building.GetState.GetModifier.GetNonFormattedValueWithBreakdownAndNoDecimalsFor('state_trade_center_max_limit_add')|v] in #v $STATE_GUANGDONG$#!"
+ canton_system_trade_center_trigger_downsize_tt: "Under the [GetLawType('law_canton_system').GetName] [concept_law], Trade Centers cannot be downsized in #v $STATE_GUANGDONG$#!"
  law_sakoku: "Sakoku"
  law_sakoku_desc: "A variant of $law_isolationism$ where contact with other nations is heavily restricted and trade is limited to only a handful of designated ports."
  sakoku_trade_center_trigger_tt: "Under the [GetLawType('law_sakoku').GetName] [concept_law], Trade Centers can only be constructed up to level [Building.GetState.GetModifier.GetNonFormattedValueWithBreakdownAndNoDecimalsFor('state_trade_center_max_limit_add')|v] in #v $STATE_KYUSHU$#!, where commerce with foreign interests can be kept under strict supervision."

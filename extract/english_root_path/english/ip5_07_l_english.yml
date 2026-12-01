@@ -229,7 +229,7 @@ rcw_map_white: "[SCOPE.sCountry('rcw_map_owner').GetName] is aligned with the #b
 rcw_map_green: "[SCOPE.sCountry('rcw_map_owner').GetName] is aligned with #b Greens#!"
 rcw_map_black: "[SCOPE.sCountry('rcw_map_owner').GetName] is aligned with the #b Anarchist Movement#!"
 rcw_map_democratic: "[SCOPE.sCountry('rcw_map_owner').GetName] is aligned with the #b White Democrats#!"
-rcw_map_separatist: "[SCOPE.sCountry('rcw_map_owner').GetName] is a #b Separatist#! nation seeking independence#!"
+rcw_map_separatist: "[SCOPE.sCountry('rcw_map_owner').GetName] is a #b Separatist#! nation seeking independence"
 rcw.4.t1: "The Red Terror in [SCOPE.sState('rcw_terror_state').GetName]"
 rcw.4.t2: "The White Terror in [SCOPE.sState('rcw_terror_state').GetName]"
 rcw.4.t3: "The Great Terror in [SCOPE.sState('rcw_terror_state').GetName]"

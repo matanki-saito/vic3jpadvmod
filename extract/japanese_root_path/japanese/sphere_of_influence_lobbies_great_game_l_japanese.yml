@@ -114,7 +114,7 @@
  force_opponent_to_renegotiate_tt: "[SCOPE.sCountry('sender_scope').GetName]は#bold 条約案#!の再交渉を余儀なくされる"
  afghanistan_abandon_claims_tt: "#v $AFG$#! は承認された国境外の全ての領有権を放棄する"
  notification_afghanistan_assistance_request_accepted_name: "[SCOPE.sCountry('relevant_country').GetName]が支援要請を受理"
- notification_afghanistan_assistance_request_accepted_desc: "[SCOPE.sCountry('related_country').GetName]がアフガニスタン統一のための支援要請を受理した。これで彼らが支援に来てくれる可能性が高まった。"
+ notification_afghanistan_assistance_request_accepted_desc: "[SCOPE.sCountry('relevant_country').GetName]がアフガニスタン統一のための支援要請を受理した。これで彼らが支援に来てくれる可能性が高まった。"
  notification_afghanistan_assistance_request_rejected_name: "[SCOPE.sCountry('relevant_country').GetName]が支援要請を拒否"
  notification_afghanistan_assistance_request_rejected_desc: "アフガニスタン統一のための支援要請に対し、[SCOPE.sCountry('relevant_country').GetName]が現時点では支援を約束できないとする返答をしてきた。"
  AFG_GBR_support_request_rejected_tt: "過去#variable 10年間#! 、#v $GBR$#! に支援要請をしたことはない"
@@ -487,12 +487,12 @@
  lobby_core.1.d: "手動で宗主国圧力団体を作成します。"
  lobby_found_tt: "[SCOPE.sCountry('lobby_found_country').GetName]の[concept_political_lobby]"
  lobby_proposal.1.t: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName]が行動を求めています" # Pro-Lobby Demand
- lobby_proposal.1.d: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName]が、我が国が[SCOPE.sCountry('third_party_country').GetName]を[SCOPE.GetRootScope.GetCountry.GetCustom('pro_lobby_demand_text_def')]することを要求している。[SCOPE.sCountry('third_party_country').GetNameNoFormatting]は[SCOPE.sCountry('related_country').GetAdjective]の利害対立国として知られている。"
+ lobby_proposal.1.d: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName]が、我が国が[SCOPE.sCountry('third_party_country').GetName]を[SCOPE.GetRootScope.GetCountry.GetCustom('pro_lobby_demand_text_def')]することを要求している。[SCOPE.sCountry('third_party_country').GetNameNoFormatting]は[SCOPE.sCountry('relevant_country').GetAdjective]の利害対立国として知られている。"
  lobby_proposal.1.f: "「できるかぎり包括的な対応を取らねばならない。そうでなければ無責任だ。[SCOPE.sCountry('third_party_country').GetAdjectiveNoFormatting]侵略はあまりにも古くさい」\n\n「強国のために、自国を駒のように使っていると受け取られはしないだろうか。そう迫られたら、どう答えるのだ？」\n\n「事情があって協力したからといって従属することにはならない。今回は、偶然にも[SCOPE.sCountry('relevant_country').GetAdjectiveNoFormatting]の関心が[ROOT.GetCountry.GetAdjectiveNoFormatting]の関心と同じだったというだけのことだ」"
  lobby_proposal.1.a: "この件を検討する。"
  lobby_proposal.1.b: "この件は我が国のためにならない。"
  lobby_proposal.2.t: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName]が行動を求めています" # Anti-Lobby Demand
- lobby_proposal.2.d: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName]が、我が国が[SCOPE.sCountry('related_country').GetName]を[SCOPE.GetRootScope.GetCountry.GetCustom('anti_lobby_demand_text_def')]することを要求している。この要求にうまく応えれば、わが国の政府はこの圧力団体の好意をかなり得られるだろう。"
+ lobby_proposal.2.d: "[SCOPE.sPoliticalLobby('relevant_lobby').GetName]が、我が国が[SCOPE.sCountry('relevant_country').GetName]を[SCOPE.GetRootScope.GetCountry.GetCustom('anti_lobby_demand_text_def')]することを要求している。この要求にうまく応えれば、わが国の政府はこの圧力団体の好意をかなり得られるだろう。"
  lobby_proposal.2.f: "「では、この要求を拒否して現状を維持しようとする者はどうするのですか？」\n\n何のためらいもなかった。返答は繰り返し練習したかのように聞こえた。そして実際にそうであった。この男は何でも先回りして考えるタイプだ。こうなることを予期して、自分の部屋を何時間も歩き回っていたのだ。\n\n「私の回答はこうだ。そもそも、そのような者が我々に近づくのを許すべきではなかったのだ。欺瞞の上に築かれた友情には何の意味もなく、そこから得られる友好はただの幻想に過ぎない」"
  lobby_proposal.2.a: "この件を検討する。"
  lobby_proposal.2.b: "この件は我が国のためにならない。"

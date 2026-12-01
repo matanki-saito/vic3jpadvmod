@@ -582,6 +582,7 @@
  law_canton_system: "広東システム"
  law_canton_system_desc: "$law_isolationism$の一形態であり、沿岸部の単一の州でしか貿易が許可されません。"
  canton_system_trade_center_trigger_tt: "[GetLawType('law_canton_system').GetName]の[concept_law]の下では、取引所は#v $STATE_GUANGDONG$#!においてレベル[Building.GetState.GetModifier.GetNonFormattedValueWithBreakdownAndNoDecimalsFor('state_trade_center_max_limit_add')|v]までしか建設できない"
+ canton_system_trade_center_trigger_downsize_tt: "[GetLawType('law_canton_system').GetName]の[concept_law]の下では、#v $STATE_GUANGDONG$#!にある取引所は縮小できない"
  law_sakoku: "鎖国"
  law_sakoku_desc: "他国との接触が厳しく制限され、貿易も指定されたわずかな港のみに限定されている、$law_isolationism$の形態の一つです。"
  sakoku_trade_center_trigger_tt: "[GetLawType('law_sakoku').GetName]の[concept_law]の下では、取引所は#v $STATE_KYUSHU$#!においてレベル[Building.GetState.GetModifier.GetNonFormattedValueWithBreakdownAndNoDecimalsFor('state_trade_center_max_limit_add')|v]までしか建設できず、外国勢力との通商は厳格な監督下に置かれる。"

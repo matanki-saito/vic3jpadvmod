@@ -581,3 +581,5 @@
   election_generic.2.e: "[SCOPE.gsInterestGroup('party_4_ig_scope').GetLeader.GetFullName] is worth hearing out."
 
   modifier_election_popularity_boost: "Favored by Voters"
+
+  argentinian_frontier_modifier: "Argentinian Frontier"

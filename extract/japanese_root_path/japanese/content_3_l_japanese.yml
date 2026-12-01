@@ -441,7 +441,7 @@
  colonial_administration_cooldown: "#variable 3#! ヶ月ごとにしか、新しい植民地統治を確立することができません。"
  colonial_administration_events.1.t: "行政の本質"
  colonial_administration_events.1.d: "[SCOPE.sCountry('newly_formed_colonial_nation_scope').GetName]の確立に伴い、新たな植民地統治の方向性を決めなければなりません。"
- colonial_administration_events.1.f: "「よし、これを書いてくれ。今度はペンを持ってるのか？あぁ、よかった。この暗黒のアフリカで、我々は今、真の文明の足がかりを築くことができる、[SCOPE.sCountry('new_formed_colonial_nation_scope').GetNameNoFormatting]と呼ばれる場所に来ている。そこから、栄光のために資源を適切に開発し…おいおい、ペンのことを訊くのはやめてくれ！これは歴史に残ることだ！」"
+ colonial_administration_events.1.f: "「よし、これを書いてくれ。今度はペンを持ってるのか？あぁ、よかった。この暗黒のアフリカで、我々は今、真の文明の足がかりを築くことができる、[SCOPE.sCountry('newly_formed_colonial_nation_scope').GetNameNoFormatting]と呼ばれる場所に来ている。そこから、栄光のために資源を適切に開発し…おいおい、ペンのことを訊くのはやめてくれ！これは歴史に残ることだ！」"
  colonial_administration_events.1.a: "これは、公認の[SCOPE.sCountry('newly_formed_colonial_nation_scope').GetAdjectiveNoFormatting]企業によって管理されます。"
  colonial_administration_events.1.b: "[SCOPE.sPop('majority_religion').GetReligion.GetName]任務は、その地域の民衆を高揚させます。"
  colonial_administration_events.1.c: "暗黒のアフリカに、新たな[SCOPE.GetRootScope.GetCountry.GetNameNoFormatting]が出現します。"

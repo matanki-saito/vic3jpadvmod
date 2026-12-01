@@ -191,6 +191,7 @@
  dreadnought_tech:0 "Dreadnought"
  dynamite:0 "Dynamite"
  dynamite_desc:0 "By applying a stabilizing agent to nitroglycerin it is possible to make a much safer and more reliable explosive."
+ dynamite_mountain_construction_tt: "Reduces the $state_construction_mult$ penalty of mountain state traits in your [Concept('concept_state', '$concept_states|q$')]"
  egalitarianism:0 "Egalitarianism"
  egalitarianism_desc:0 "Egalitarianism is the doctrine of the equality of mankind and the desirability of political, economic and social equality."
  electric_arc_process:0 "Electric Arc Process"

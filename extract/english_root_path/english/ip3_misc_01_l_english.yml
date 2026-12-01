@@ -179,8 +179,8 @@ red_summer_progress_bar_desc: "Revolution: #v [JournalEntry.GetCurrentBarProgres
 red_summer_counter_revolution_progress_bar: "Counter-Revolution"
 red_summer_counter_revolution_progress_bar_desc: "Counter-Revolution: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%]#! ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|1]/100)"
 
-no_radical_agitators_or_politicians_tt: "No [concept_leader] or [concept_agitator] in this Country has the [GetIdeology('ideology_radical').GetName] [concept_ideology]"
-all_radical_movements_suppressed_tt: "All [GetIdeology('ideology_radical_movement').GetName] or [GetIdeology('ideology_national_liberal_movement').GetName] [Concept('concept_political_movement', '$concept_political_movements|q$')] are [Concept('concept_suppress','$concept_suppressed|q$')], with [Concept('concept_political_movement_support','$concept_political_movement_support_short|q$')] below #v 10%#!"
+no_radical_agitators_or_politicians_tt: "No [concept_leader] or [concept_agitator] in this Country has had the [GetIdeology('ideology_radical').GetName] [concept_ideology] for #v 12#! consecutive months"
+all_radical_movements_suppressed_tt: "All [GetIdeology('ideology_radical_movement').GetName] or [GetIdeology('ideology_national_liberal_movement').GetName] [Concept('concept_political_movement', '$concept_political_movements|q$')] are [Concept('concept_suppress','$concept_suppressed|q$')], with [Concept('concept_political_movement_support','$concept_political_movement_support_short|q$')] below #v 10%#! for #v 12#! consecutive months"
 
 red_summer_legitimacy_tt: "[concept_legitimacy]"
 red_summer_liberal_movements_tt: "[Concept('concept_political_movement_support', '$concept_political_movement_support_short|q$')] of [GetIdeology('ideology_liberal_movement').GetName] and [GetIdeology('ideology_modernizer').GetName] [Concept('concept_political_movement','$concept_political_movements_short|q$')]"

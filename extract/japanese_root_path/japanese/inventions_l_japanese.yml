@@ -191,6 +191,7 @@
  dreadnought_tech: "弩級戦艦"
  dynamite: "ダイナマイト"
  dynamite_desc: "ニトログリセリンに安定剤を混合することで、はるかに安全で信頼性の高い爆薬を製造することが可能になります。"
+ dynamite_mountain_construction_tt: "自国の[Concept('concept_state', '$concept_states|q$')]において、山岳の州の特性による$state_construction_mult$へのペナルティが軽減される"
  egalitarianism: "平等主義"
  egalitarianism_desc: "平等主義は、人類の平等と政治的、経済的、そして社会的な平等の魅力的な特性を説く教義です。"
  electric_arc_process: "電弧法"

@@ -304,6 +304,7 @@
  wa_migration_completion_tt: "Our incorporated states in the #variable Pacific Coast#! and #variable Great Plains#! have met our target population"
  ca_migration_completion_tt: "Our incorporated states in #variable Central America#! and #variable Mexico#! have met our target population"
  sa_migration_attraction: "Coming to America"
+ separatist_arms_caches: "Separatist Arms Caches"
  populated_southamerica: "Populated Nation"
  sa_migration.3.t: "Multitudinous"
  sa_migration.3.d: "Great masses of people now inhabit the [ROOT.GetCountry.GetAdjective] nation, thanks to our efforts to attract migrants and grow our population."

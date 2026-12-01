@@ -603,17 +603,18 @@
  POP_EFFECT_FILTER_RELIGION: "[Religion.GetName] "
  POP_EFFECT_FILTER_POP_TYPE: "[PopType.GetName] "
  POP_EFFECT_FILTER_STRATA: "[Localize('$STRATA|q$')] "
+ POP_LOYALTY_EFFECT_AFFECTED: " (@population!$AMOUNT|Kv$)"
 
- ADD_RADICALS: "$VALUE|-=1%$ of $FILTER_DESC$ become more [concept_radical]"
- ADD_RADICALS_FIRST: "$VALUE|-=1%$ of $FILTER_DESC$ in [COUNTRY.GetNameNoFlag] become more [concept_radical]"
- ADD_RADICALS_THIRD: "$VALUE|-=1%$ of $FILTER_DESC$ in [COUNTRY.GetName] become more [concept_radical]"
+ ADD_RADICALS: "$VALUE|-=1%$$AFFECTED_DESC$ of $FILTER_DESC$ become more [concept_radical]"
+ ADD_RADICALS_FIRST: "$VALUE|-=1%$$AFFECTED_DESC$ of $FILTER_DESC$ in [COUNTRY.GetNameNoFlag] become more [concept_radical]"
+ ADD_RADICALS_THIRD: "$VALUE|-=1%$$AFFECTED_DESC$ of $FILTER_DESC$ in [COUNTRY.GetName] become more [concept_radical]"
 
- ADD_LOYALISTS: "$VALUE|+=1%$ of $FILTER_DESC$ become more [concept_loyalist]"
- ADD_LOYALISTS_FIRST: "$VALUE|+=1%$ of $FILTER_DESC$ in [COUNTRY.GetNameNoFlag] become more [concept_loyalist]"
- ADD_LOYALISTS_THIRD: "$VALUE|+=1%$ of $FILTER_DESC$ in [COUNTRY.GetName] become more [concept_loyalist]"
+ ADD_LOYALISTS: "$VALUE|+=1%$$AFFECTED_DESC$ of $FILTER_DESC$ become more [concept_loyalist]"
+ ADD_LOYALISTS_FIRST: "$VALUE|+=1%$$AFFECTED_DESC$ of $FILTER_DESC$ in [COUNTRY.GetNameNoFlag] become more [concept_loyalist]"
+ ADD_LOYALISTS_THIRD: "$VALUE|+=1%$$AFFECTED_DESC$ of $FILTER_DESC$ in [COUNTRY.GetName] become more [concept_loyalist]"
 
- ADD_RADICALS_IN_STATE_THIRD: "$VALUE|-=1%$ of $FILTER_DESC$ in [STATE.GetName] become more [concept_radical]"
- ADD_LOYALISTS_IN_STATE_THIRD: "$VALUE|+=1%$ of $FILTER_DESC$ in [STATE.GetName] become more [concept_loyalist]"
+ ADD_RADICALS_IN_STATE_THIRD: "$VALUE|-=1%$$AFFECTED_DESC$ of $FILTER_DESC$ in [STATE.GetName] become more [concept_radical]"
+ ADD_LOYALISTS_IN_STATE_THIRD: "$VALUE|+=1%$$AFFECTED_DESC$ of $FILTER_DESC$ in [STATE.GetName] become more [concept_loyalist]"
 
  KILL_POPULATION_PERCENT: "$VALUE|%v$ of $FILTER_DESC$ lose their lives"
  KILL_POPULATION_PERCENT_THIRD: "$VALUE|1%v$ of $FILTER_DESC$ in [COUNTRY.GetName] lose their lives"

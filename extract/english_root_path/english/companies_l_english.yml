@@ -35,7 +35,7 @@
  COMPANY_CANNOT_ESTABLISH_IS_INSURRECTIONARY: "[Concept('concept_insurrection', '$concept_insurrectionary|q$')] [Concept('concept_country', '$concept_countries|q$')] cannot establish [Concept('concept_company','$concept_companies|q$')]"
 
  COMPANY_FASTPROSPERITY_IS_ACTIVE: ""fastprosperity" is active"
- 
+
  COMPANY_PRODUCING_PRESTIGE_GOODS_HEADER: "[SelectLocalization(Company.IsProducingPrestigeGoods,'COMPANY_PRESTIGE_GOODS_ENABLED','COMPANY_PRESTIGE_GOODS_DISABLED')]"
  COMPANY_PRESTIGE_GOODS_DISABLED: "@red_cross! $PRESTIGE_GOODS_CONCEPT$ (#n Disabled#!)"
  COMPANY_PRESTIGE_GOODS_ENABLED: "@green_checkmark! $PRESTIGE_GOODS_CONCEPT$"
@@ -83,12 +83,15 @@
  COMPANY_TYPE_HEADQUARTER_STATE: "Potential headquarter location: [CompanyType.GetPotentialState.GetCountry.GetFlagTextIcon] [CompanyType.GetPotentialState.GetName]"
  COMPANY_PROSPERITY_MODIFIER_HEADER: "Activates when [Concept('concept_prosperity','$concept_prosperous|q$')]:"
  COMPANY_TYPE_PROSPERITY_MODIFIER: "[CompanyType.GetProsperityModifier.GetDesc]"
- 
 
- COMPANY_PROSPERITY_TOOLTIP: "#header [Company.GetName] [concept_prosperity]#!\n$COMPANY_PROSPERITY_FORMATTED$\n$TOOLTIP_DELIMITER$\nTarget is [Company.GetTargetProsperity|v0], due to:#indent_newline:2   \n[Company.GetTargetProsperityBreakdown]#!"
+
+ COMPANY_PROSPERITY_TOOLTIP: "#header [Company.GetName] [concept_prosperity]#!\n$COMPANY_PROSPERITY_FORMATTED$\n$TOOLTIP_DELIMITER$\nTarget is [Company.GetTargetProsperity|v0], due to:#indent_newline:2   \n[Company.GetTargetProsperityBreakdown]#!\n\n$COMPANY_PROSPERITY_MODIFIERS$"
+ COMPANY_PROSPERITY_MODIFIERS: "$COMPANY_PROSPERITY_MODIFIERS_TITLE$#indent_newline:3 \n$COMPANY_PROSPERITY_MODIFIER$#!"
+ COMPANY_PROSPERITY_MODIFIERS_TITLE: "#title #tooltippable;tooltip:[Company.GetTooltipTag],COMPANY_PROSPERITY_LIMITS_TOOLTIP [SelectLocalization(Company.IsProsperous, 'ACTIVE', 'INACTIVE')]#! [Concept('concept_modifier','$concept_modifiers|q$')]:#!"
+ COMPANY_PROSPERITY_LIMITS_TOOLTIP: "#header [Concept('concept_prosperity','$concept_prosperous|q$')] [concept_company] [Concept('concept_modifier','$concept_modifiers|q$')]#!\nAffects the whole [concept_country]\n$TOOLTIP_DELIMITER$\nThe $concept_modifiers$ are active while this $concept_company$ is $concept_prosperous$. It becomes $concept_prosperous$ when its $concept_prosperity$ reaches #v [GetDefine('NEconomy','COMPANY_PROSPERITY_BONUS_ACTIVATION_THRESHOLD')]#! and stops being $concept_prosperous$ when it falls below #v [GetDefine('NEconomy','COMPANY_PROSPERITY_BONUS_DEACTIVATION_THRESHOLD')]#!."
 
  COMPANY_PROSPERITY_FORMATTED: "@prosperity! [Company.GetProsperity|v0] [AddLocalizationIf(NotEqualTo_CFixedPoint(Company.GetProsperity, Company.GetTargetProsperity), 'COMPANY_TARGET_PROSPERITY_LINE')]"
- COMPANY_TARGET_PROSPERITY_LINE: "@arrow_right! [Company.GetTargetProsperity|v0] [concept_prosperity] $FORMATTED_PROSPERITY_CHANGE$"
+ COMPANY_TARGET_PROSPERITY_LINE: "@arrow_right! [Company.GetTargetProsperity|v0] $concept_prosperity$ $FORMATTED_PROSPERITY_CHANGE$"
  FORMATTED_PROSPERITY_CHANGE: "(#tooltippable;tooltip:[Company.GetTooltipTag],COMPANY_PROSPERITY_CHANGE_TOOLTIP [SelectLocalization(IsZero_CFixedPoint(Company.GetProsperityChange), 'PLUS_MINUS_ZERO', 'PROSPERITY_CHANGE')]#! every week)"
  COMPANY_TARGET_PROSPERITY_DESC: "#header [concept_prosperity] Target#!\nTarget: @prosperity! $VALUE|v1$\n$TOOLTIP_DELIMITER$\n$DETAILS$"
  COMPANY_PROSPERITY_CHANGE_DESC: "#header Weekly [concept_prosperity] Change#!\n$VALUE|v1$ for $COMPANY_NAME$\n$TOOLTIP_DELIMITER$\n$DETAILS$"
@@ -111,7 +114,7 @@
  AVAILABLE_COMPANIES: "Available Companies"
  POTENTIAL_COMPANIES: "Potential Companies"
  ATTAINABLE_COMPANIES: "Attainable Companies"
- 
+
  # Fallback names if dynamic naming fails
  company_basic_agriculture_1: "Quality Grains Inc."
  company_basic_agriculture_2: "Agricultural Development Society"
@@ -138,7 +141,7 @@
  company_basic_gold_mining: "Precious Metals Syndicate"
  company_basic_electrics: "Home Electrics Inc."
  company_basic_weapons: "Armament Works"
- 
+
  # Dynamic company names
  company_basic_agriculture_1_dynamic_name_tag_singular: "Grain"
  company_basic_agriculture_1_dynamic_name_tag_plural: "Grains"
@@ -190,7 +193,7 @@
  company_basic_electrics_dynamic_name_tag_plural: "Electrics"
  company_basic_weapons_dynamic_name_tag_singular: "Armament"
  company_basic_weapons_dynamic_name_tag_plural: "Armaments"
- 
+
  dynamic_company_type_company: "Company"
  dynamic_company_type_consortium: "Consortium"
  dynamic_company_type_corporation: "Corporation"
@@ -200,13 +203,13 @@
  dynamic_company_type_guild: "Guild"
  dynamic_company_type_society: "Society"
  dynamic_company_type_fellowship: "Fellowship"
- 
+
  dynamic_company_name_country_1: "[COUNTRY.GetAdjectiveNoFormatting] $DYNAMIC_NAME_TAG$ $TYPE_NAME$"
  dynamic_company_name_country_2: "[COUNTRY.GetAdjectiveNoFormatting] $DYNAMIC_NAME_TAG$"
  dynamic_company_name_country_3: "$DYNAMIC_NAME_TAG$ $TYPE_NAME$ of [COUNTRY.GetNameNoFormatting]"
  dynamic_company_name_country_4: "[COUNTRY.GetAdjectiveNoFormatting] $DYNAMIC_NAME_TAG$ Inc."
  dynamic_company_name_country_5: "Combined [COUNTRY.GetAdjectiveNoFormatting] $DYNAMIC_NAME_TAG$ $TYPE_NAME$"
- 
+
  dynamic_company_name_state_1: "[STATE_REGION.GetNameNoFormatting] $DYNAMIC_NAME_TAG$ $TYPE_NAME$"
  dynamic_company_name_state_2: "[STATE_REGION.GetNameNoFormatting] $DYNAMIC_NAME_TAG$"
  dynamic_company_name_state_3: "$DYNAMIC_NAME_TAG$ $TYPE_NAME$ of [STATE_REGION.GetNameNoFormatting]"
@@ -361,8 +364,9 @@
  company_eea: "Empresas Eléctricas Asociadas"
 
  company_construction_power_bloc: "United Construction Conglomerate"
- 
+
  company_national_iranian_oil_tt: "We do not have the #bold Anglo-Persian Oil Company#! as an active [concept_company]."
+ company_national_iranian_oil_british_tt: "We are not #b $GBR_ADJ$#! and have no [concept_alliance] with a #b $GBR_ADJ$#! [concept_country]#!"
  company_anglo_persian_oil_tt: "We do not have the #bold National Iranian Oil Company#! as an active [concept_company]."
 
  CANNOT_TOGGLE_COMPANY_GRANTED_CHARTER: "$DESC$"
@@ -374,7 +378,7 @@
  COMPANY_CHARTER_ON_COOLDOWN: "#b Cannot#! be removed until #b [DATE.GetString]#!"
 
  BUILDING_OWNED_BY_COMPANY: "Owned by [Company.GetNameNoFormatting]"
- 
+
  PRODUCTIVITY_TREND: "[concept_productivity]"
  PROSPERITY_TREND: "[concept_prosperity]"
  PROFIT_TREND: "$COMPANY_PROFIT_TITLE$"

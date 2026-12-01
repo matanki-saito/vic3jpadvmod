@@ -215,7 +215,7 @@
  kobu_gattai_2_tt: "$shogunate_additional_requirements_tt$ #indent_newline:3 \n$kobu_gattai_3_tt$"
  kobu_gattai_3_tt: "• $ruler_is_japanese_shogun_tt$\n• $shogun_imperial_marriage_tt$\n• $shogun_renewed_bakufu_tt$"
  kogi_yoron_tt: "#b 幕府#!は#b 天皇#!の制限付きの復権と、#b 議会制政府#!の確立を追及する"
- kogi_yoron_2_tt: "#header [concept_tolls]#!\n[SelectLocalization(State.GetBuilding('building_naval_fortification').IsValid, 'STRAIT_TOLL_TOOLTIP_ACTIVE', 'STRAIT_TOLL_TOOLTIP_INACTIVE')]"
+ kogi_yoron_2_tt: "$shogunate_additional_requirements_tt$ #indent_newline:3 \n$kogi_yoron_3_tt$"
  kogi_yoron_3_tt: "• $is_democratic_tt$\n• $landowners_in_government_tt$\n• $landowners_leader_is_tokugawa_tt$\n• $shogun_restored_emperor_tt$"
  je_meiji_shogunate_results_unknown_tt: "結果は#b 幕府#!の改革計画に左右される"
  kobu_gattai_trigger_tt: "#b 幕府#!と#b 朝廷#!の一体化を追及している"

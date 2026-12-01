@@ -195,7 +195,6 @@
  je_springtime_of_the_peoples_tt_4: "If completed with a #ITALIC Reactionary Victory:#!\nTriggers the event #variable $peoples_springtime.8.t$#!"
   #je_springtime_of_the_peoples_custom_complete: "The international current of revolutionary sentiment has subsided."
  springtime_of_the_peoples_timer_tt: "The following has been true for #b 12#! consecutive months (currently #v [ROOT.GetCountry.MakeScope.Var('springtime_timer_var').GetValue]#!):"
- springtime_of_the_peoples_timer_dummy_tt: "The following has been true for #b 12#! consecutive months:"
 
   # Suffragist Events
  je_suffragists: "Call for Women’s Suffrage"

@@ -291,6 +291,7 @@
  wa_migration_completion_tt: "我々の#variable 太平洋沿岸#!と#variable グレートプレーンズ#!における併合された州は目標人口を満たしている"
  ca_migration_completion_tt: "我々の#variable 中央アメリカ#!と#variable メキシコ#!における併合された州は目標人口を満たしている"
  sa_migration_attraction: "アメリカへの移住"
+ separatist_arms_caches: "分離主義者の隠し武器庫"
  populated_southamerica: "人口の多い国"
  sa_migration.3.t: "おびただしい数"
  sa_migration.3.d: "移民を誘致し、人口を増やす努力をしてきたことで[ROOT.GetCountry.GetAdjective]には今や大勢の人々が住んでいる。"
