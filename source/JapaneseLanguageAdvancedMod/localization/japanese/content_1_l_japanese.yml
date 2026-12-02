@@ -396,7 +396,7 @@
  communism.2.c: "神はいない！主はいない！無政府主義よ永遠に！"
  vanguardism_viable_tt: "[GetPopType('peasants').GetName]が総人口の#v 25%#!超を占めている、または[concept_gdp_per_capita]が上位#v 20#!位に入っていない"
  chose_vanguardism.tt: "[SCOPE.gsInterestGroup('unions').GetName]は、[concept_political_movement]から[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short|q$')]場合、[GetIdeology('ideology_vanguardist').GetName]のリーダーを選択する可能性がはるかに高いです。"
- chose_communism.tt: "[SCOPE.gsInterestGroup('unions').GetName]は、該当する[concept_political_movement]から[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short|q$')]場合、[GetIdeology('ideology_communist_leader').GetName]のリーダーを選ぶ可能性が大きく高まる。"
+ chose_communism.tt: "[SCOPE.gsInterestGroup('unions').GetName]は、[concept_political_movement]から[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short|q$')]場合、[GetIdeology('ideology_communist_leader').GetName]のリーダーを選択する可能性がはるかに高いです。"
  chose_anarchism.tt: "[SCOPE.gsInterestGroup('unions').GetName]は、[concept_political_movement]から[Concept('concept_political_movement_pressure','$concept_political_movement_pressured_short|q$')]場合、[GetIdeology('ideology_anarchist').GetName]のリーダーを選択する可能性がはるかに高いです。"
  je_anarchy: "相互扶助"
  je_anarchy_no_pop_below_sol_tt: "[ROOT.GetCountry.GetName]には、[concept_sol]が#v 10#!未満の[concept_pop]はいない"

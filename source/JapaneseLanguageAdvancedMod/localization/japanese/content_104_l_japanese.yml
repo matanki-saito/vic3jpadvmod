@@ -153,7 +153,7 @@
  Marx: "マルクス"
  communist_agitator_tt: "[GetIdeology('ideology_communist_leader').GetName]の[concept_agitator]が[ROOT.GetCountry.GetNameNoFormatting]に出現する"
  communist_agitator_scopeless_tt: "この[concept_country]に[GetIdeology('ideology_communist_leader').GetName]の[concept_agitator]が出現する"
- exile_communist_agitator_tt: "[GetIdeology('ideology_communist_leader').GetName]の[concept_agitator]が[concept_exile]者として出現する"
+ exile_communist_agitator_tt: "[GetIdeology('ideology_communist_leader').GetName][concept_agitator]が[concept_exile]になった"
  marx_spawn_tt: "[SCOPE.sCharacter('marx_scope').GetFullName]が[ROOT.GetCountry.GetNameNoFormatting]に出現する"
  marx_exile_tt: "[SCOPE.sCharacter('marx_scope').GetFullName]が[concept_exile]者として出現する"
  anarchist_agitator_tt: "[GetIdeology('ideology_anarchist').GetName]の[concept_agitator]が[ROOT.GetCountry.GetNameNoFormatting]に出現する"

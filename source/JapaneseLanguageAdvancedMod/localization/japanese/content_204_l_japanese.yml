@@ -384,7 +384,7 @@
  gran_colombia.2.f: "数え切れないほどの混乱と数千人の血を経て、世界の舞台に新たなプレイヤーが登場する。一つの国家、一つの目的、すべての兄弟がついにスペインの王権を捨てたのだ。南米に新しい日がやってきた。神と人類の眼前で、すべての人々に立派な大コロンビアを伝えよう。"
  gran_colombia.2.a: "この日は歴史に刻まれるだろう！"
  gran_colombia.2.b: "我々はカリブ海の友を忘れてはいない。"
- radicalise_haitian_caribenos_tt: "[SCOPE.sCulture('caribeno_scope').GetName]の国家主義者の扇動の波が#bold ハイチ#!を通過する"
+ radicalise_haitian_caribenos_tt: "[SCOPE.sCulture('caribeno_scope').GetName]の民族主義者の扇動の波が#bold ハイチ#!を通過する"
  je_andean_federation: "ボリバルの野望"
  je_andean_federation_reason: "シモン・ボリバル最大の野望は同氏が提案したアンデス連邦、つまりラテンアメリカ全体の大連合であった。パナマ会議での一度目の失敗にもかかわらず、そののち風向きが変わり、ヨーロッパとアメリカの侵食の脅威がこのアイデアが復活する可能性のある環境を作り出した。"
  has_rejected_andean_federation_tt: "我々は#bold 連邦#!の設立を拒否した。"
