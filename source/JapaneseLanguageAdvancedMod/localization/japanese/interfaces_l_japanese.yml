@@ -680,7 +680,7 @@
  TREATY_DRAFT_ACCEPTANCE_WITH_LABEL_SHIP: "#v #tooltippable [TreatyDraft.GetArticleTypeAcceptanceWithShip(ArticleType.Self,ArticleDraft.GetFirstOrSource.Self,Ship.Self)|+=0]#!#!受諾"
  STATIC_TREATY_ACCEPTANCE_VALUE_FORMAT: "$VALUE|+=0$ $KEY$"
  DIPLOMATIC_PLAY_ACCEPTANCE_VALUE_FORMAT: "$VALUE|=+0$ $KEY$"
- TREATY_STATIC_ACCEPTANCE: "その他の要因により#P #variable #tooltippable #tooltip:$BREAKDOWN$$VALUE|=+$# !#!#!#!"
+ TREATY_STATIC_ACCEPTANCE: "#P #variable #tooltippable #tooltip:$BREAKDOWN$ $VALUE|=+$#!#!#!#! (その他の要因) "
  TREATY_PREVIOUS_REJECTION_ACCEPTANCE: "以前拒否された$concept_treaty$に関する改善が不十分なため、$VALUE|=+$です (最小値は$MIN_VALUE|v=+$) "
  TREATY_ARTICLE_ACCEPTANCE_CAP_MAX: "$DELTA|+=0$ ($concept_articles$[TREATY_ARTICLE_TYPE.GetName]に対する最大許容値$CAP|+=0$を超過) "
  TREATY_ARTICLE_ACCEPTANCE_CAP_MIN: "$DELTA|+=0$ ($concept_articles$[TREATY_ARTICLE_TYPE.GetName]に対する最小許容値$CAP|+=0$未満) "
