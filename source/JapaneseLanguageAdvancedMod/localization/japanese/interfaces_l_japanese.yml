@@ -4905,7 +4905,7 @@
  FAILED_HIRE_REASON_LOW_QUALIFICATIONS: "@red_cross! #tooltippable #tooltip:$BREAKDOWN_TAG$ #variable $NUM_QUALIFIED_POPS|1*$#!#!#!POPは、[BUILDING.GetState.GetName]で[POP_TYPE.GetName]になるための[concept_pop_qualifications]を満たしている。[BUILDING.GetName]では、合計で#variable $TOTAL_TO_BE_HIRED|1*$#!を雇用したがっている。"
  FAILED_HIRE_LOW_QUALIFICATIONS_BREAKDOWN: "$BREAKDOWN$"
  FAILED_HIRE_REASON_SLAVERY: "@red_cross! [POP_TYPE.GetName]は、[concept_unemployed]または[concept_subsistence_building]で働いている場合にのみ雇用可能"
- FAILED_HIRE_REASON_LOW_EARNINGS: "@red_cross! [Concept('concept_employment','$concept_employees|q$')]を追加雇用すると、[concept_productivity]が低下し、[BUILDING.GetState.GetName]の[BUILDING.GetName]の採算が取れなくなる (@money!$CUR_PRODUCTIVITY|1v$ ―>@money!$NEW_PRODUCTIVITY|1v$) "
+ FAILED_HIRE_REASON_LOW_EARNINGS: "@red_cross! [Concept('concept_employment','$concept_employees|q$')]を追加雇用すると、[concept_productivity]の低下により[BUILDING.GetState.GetName]の[BUILDING.GetName]の採算が取れなくなります (@money!$CUR_PRODUCTIVITY|1v$ ―&gt;@money!$NEW_PRODUCTIVITY|1v$) "
  FAILED_HIRE_REASON_LOW_PRODUCTIVITY: "@red_cross! [BUILDING.GetState.GetName]の[BUILDING.GetName]が[concept_state]で他の[Concept('concept_building','$concept_buildings|q$')]と[Concept('concept_employment','$concept_employees|q$')]の取り合いに勝つためには、[concept_productivity]をさらに高める必要があります。"
  FAILED_HIRE_REASON_COOLDOWN: "@red_cross! [BUILDING.GetState.GetName]の[BUILDING.GetName]は最近[Concept('concept_employment','$concept_employees|q$')]を追加雇用できなかったため、#v $DATE$#!まで追加雇用を行いません"
  FAILED_HIRE_REASON_JOB_SATISFACTION: "@red_cross! [BUILDING.GetState.GetName]における[BUILDING.GetName]の[POP_TYPE.GetName]は現在の[concept_employment]に関して、[Concept('concept_job_satisfaction','$concept_job_satisfaction_satisfied|q$')]です ($NUM_QUALIFIED_POPS|v1*$[TARGET_POP_TYPE.GetName]の資格を持つ) "
